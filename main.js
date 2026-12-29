@@ -187,8 +187,21 @@ window.openAnthonProject = function(el){
 // =====================
 window.openMarket = function(el){
 
-    setActiveMenu(el, "Marketplace");
-
-    alert("GiThub PROJECT under construct");
+    window.open(
+        "https://github.com/Maxithree",
+        "_blank",
+        "noopener,noreferrer"
+    );
 
 };
+
+
+
+
+// window.openMarket = function(el){
+
+//     setActiveMenu(el, "Marketplace");
+
+//     alert("GiThub PROJECT under construct");
+
+// };
